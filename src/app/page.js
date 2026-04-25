@@ -1,7 +1,6 @@
 export default function HomePage() {
   return (
     <div style={{
-      // Kurangi 100vh dengan perkiraan tinggi Navbar/spacer Anda (misal 60px)
       minHeight: 'calc(100vh - 60px)', 
       width: '100%',
       backgroundImage: "url('/12.png')", 
@@ -14,7 +13,7 @@ export default function HomePage() {
       fontFamily: 'Arial, sans-serif',
       padding: '20px',
       boxSizing: 'border-box',
-      overflow: 'hidden' // Tambahkan ini untuk benar-benar mengunci scroll jika ada elemen yang melebar
+      overflow: 'hidden'
     }}>
       
       <div style={{
