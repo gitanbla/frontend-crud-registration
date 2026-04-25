@@ -1,7 +1,8 @@
 export default function HomePage() {
   return (
     <div style={{
-      minHeight: '100vh', 
+      // Kurangi 100vh dengan perkiraan tinggi Navbar/spacer Anda (misal 60px)
+      minHeight: 'calc(100vh - 60px)', 
       width: '100%',
       backgroundImage: "url('/12.png')", 
       backgroundSize: 'cover',
@@ -12,7 +13,8 @@ export default function HomePage() {
       justifyContent: 'center', 
       fontFamily: 'Arial, sans-serif',
       padding: '20px',
-      boxSizing: 'border-box'
+      boxSizing: 'border-box',
+      overflow: 'hidden' // Tambahkan ini untuk benar-benar mengunci scroll jika ada elemen yang melebar
     }}>
       
       <div style={{

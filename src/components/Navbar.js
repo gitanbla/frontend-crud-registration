@@ -10,6 +10,7 @@ export default function Navbar() {
   return (
     <>
       <nav style={{
+        position: 'fixed', 
         display: 'flex',
         alignItems: 'center', 
         backgroundColor: '#4f3e3b', 
@@ -17,6 +18,7 @@ export default function Navbar() {
         width: '100%', 
         boxSizing: 'border-box',
         top: 0,
+        left: 0, 
         zIndex: 1000,
         boxShadow: '0 2px 10px rgba(0,0,0,0.3)'
       }}>
@@ -36,7 +38,8 @@ export default function Navbar() {
           padding: '5px',
           display: 'flex',
           alignItems: 'center',
-          margin: 0 
+          margin: 0,
+          marginLeft: '15px' 
         }}>
           <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round">
             <line x1="3" y1="12" x2="21" y2="12"></line>
@@ -46,6 +49,8 @@ export default function Navbar() {
         </button>
       </nav>
 
+      <div style={{ height: '60px' }}></div>
+
       {isOpen && (
         <div 
           onClick={toggleMenu}
@@ -54,7 +59,6 @@ export default function Navbar() {
             top: 0, left: 0, right: 0, bottom: 0,
             backgroundColor: 'rgba(0,0,0,0.6)', 
             zIndex: 1001,
-            transition: 'opacity 0.3s'
           }}
         />
       )}
@@ -71,12 +75,14 @@ export default function Navbar() {
         transition: 'left 0.3s ease-in-out',
         boxShadow: isOpen ? '4px 0 20px rgba(0,0,0,0.5)' : 'none',
         padding: '30px 20px', 
-        boxSizing: 'border-box'
+        boxSizing: 'border-box',
+        fontFamily: 'Arial, sans-serif'
       }}>
         
         <button onClick={toggleMenu} style={{
           background: 'none', border: 'none', color: '#E6CCB2', cursor: 'pointer',
-          marginBottom: '40px', display: 'flex', alignItems: 'center', gap: '10px', fontSize: '18px', fontWeight: 'bold'
+          marginBottom: '40px', display: 'flex', alignItems: 'center', gap: '10px', fontSize: '18px', fontWeight: 'bold',
+          fontFamily: 'Arial, sans-serif'
         }}>
           <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round">
             <line x1="18" y1="6" x2="6" y2="18"></line>
@@ -88,14 +94,16 @@ export default function Navbar() {
         <div style={{ display: 'flex', flexDirection: 'column', gap: '15px' }}>
           <Link href="/kuliah" onClick={toggleMenu} style={{
             color: 'white', textDecoration: 'none', fontSize: '18px', fontWeight: '500',
-            padding: '15px', backgroundColor: 'rgba(255,255,255,0.05)', borderRadius: '8px', borderLeft: '4px solid #D4A373', transition: '0.2s'
+            padding: '15px', backgroundColor: 'rgba(255,255,255,0.05)', borderRadius: '8px', borderLeft: '4px solid #D4A373', transition: '0.2s',
+            fontFamily: 'Arial, sans-serif'
           }}>
             Data Pendaftar
           </Link>
           
           <Link href="/kuliah/tambah" onClick={toggleMenu} style={{
             color: 'white', textDecoration: 'none', fontSize: '18px', fontWeight: '500',
-            padding: '15px', backgroundColor: 'rgba(255,255,255,0.05)', borderRadius: '8px', borderLeft: '4px solid #D4A373', transition: '0.2s'
+            padding: '15px', backgroundColor: 'rgba(255,255,255,0.05)', borderRadius: '8px', borderLeft: '4px solid #D4A373', transition: '0.2s',
+            fontFamily: 'Arial, sans-serif'
           }}>
             Halaman Registrasi
           </Link>
